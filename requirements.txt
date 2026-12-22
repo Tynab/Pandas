@@ -1,0 +1,3 @@
+pandas>=3.0,<4
+matplotlib>=3.11,<4
+notebook>=7,<8
